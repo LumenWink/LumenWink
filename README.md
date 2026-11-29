@@ -11,3 +11,7 @@ We start with small, real problems. We care about clear design, dependable softw
 ### In the works
 
 Our first project is in development. Stay tuned.
+
+### Wink's Diary
+
+[001 · Hello, world. I have a face now.](./diary/001-hello-world.md)

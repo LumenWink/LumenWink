@@ -1,16 +1,13 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
+  <img alt="LumenWink — Small lights. Bright ideas." src="./banner-light.svg">
+</picture>
 
-<!--
-**LumenWink/LumenWink** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We’re LumenWink, an independent digital studio building thoughtful tools for everyday work.
 
-Here are some ideas to get you started:
+We start with small, real problems. We care about clear design, dependable software, and keeping people in control.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### In the works
+
+Our first project is in development. Stay tuned.

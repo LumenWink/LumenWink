@@ -8,9 +8,15 @@ We’re LumenWink, an independent digital studio building thoughtful tools for e
 
 We start with small, real problems. We care about clear design, dependable software, and keeping people in control.
 
-### In the works
+### Made by LumenWink
 
-Our first project is in development. Stay tuned.
+**Revision Watch**
+
+A local-first research agent for tracking changes, preserving evidence, and keeping people in control.
+
+[Explore the project](https://github.com/LumenWink/revision-watch) · [Product website](https://lumenwink.github.io/revision-watch/)
+
+[001 · Not every change needs to be made.](./made/001-revision-watch.md)
 
 ### Wink's Diary
 
